@@ -62,17 +62,126 @@ My interests lie in transforming research concepts into practical AI solutions, 
 
 ---
 
-🛠️ Technical Arsenal
 
-<div align="center">Programming Languages
+<img 
+## 🛠️ Technical Arsenal
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql" />AI / ML / Deep Learning
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pytorch" />Generative AI & Backend
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,docker,postgres,sqlite" />Development Tools
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=python" width="45"/><br/>Python
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=java" width="45"/><br/>Java
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=mysql" width="45"/><br/>MySQL
+</td>
+</tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" /></div>AI Technologies: LangChain • Groq • LLMs • RAG • Agentic AI • NLP • ChromaDB • Semantic Search
+### 🧠 AI / ML / Deep Learning
+
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=tensorflow" width="45"/><br/>TensorFlow
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=pytorch" width="45"/><br/>PyTorch
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=opencv" width="45"/><br/>OpenCV
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=sklearn" width="45"/><br/>Scikit-learn
+</td>
+</tr>
+</table>
+
+### 🤖 Generative AI & LLM Technologies
+
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="45"/><br/>LangChain
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/groq/F55036" width="45"/><br/>Groq
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="45"/><br/>Hugging Face
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/openai/412991" width="45"/><br/>LLMs
+</td>
+</tr>
+<tr>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/chroma/FF6F61" width="45"/><br/>ChromaDB
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/semanticweb/3B82F6" width="45"/><br/>RAG
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="45"/><br/>AI Workflows
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/json/000000" width="45"/><br/>AI Agents
+</td>
+</tr>
+</table>
+
+### ⚙️ Backend & Databases
+
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=fastapi" width="45"/><br/>FastAPI
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=flask" width="45"/><br/>Flask
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=postgres" width="45"/><br/>PostgreSQL
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=sqlite" width="45"/><br/>SQLite
+</td>
+</tr>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=docker" width="45"/><br/>Docker
+</td>
+</tr>
+</table>
+
+### 🔧 Development Tools
+
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=git" width="45"/><br/>Git
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=github" width="45"/><br/>GitHub
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br/>VS Code
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=linux" width="45"/><br/>Linux
+</td>
+</tr>
+</table>
+
+</div>
+
+---
 
 ---
 
