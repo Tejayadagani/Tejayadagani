@@ -187,14 +187,19 @@ flowchart LR
 
 ---
 
-🤝 Let's Connect!
 
-I'm always interested in connecting with developers, AI researchers and people working on innovative technologies.
+## 🤝 Let's Connect!
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)" (https://github.com/Tejayadagani)
+I'm always interested in connecting with developers, AI researchers, and people working on innovative technologies.
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/teja-yadagani-1a01b72bb)
+<div align="center">
 
-Building today. Innovating tomorrow. 🚀
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tejayadagani)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teja-yadagani-1a01b72bb)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadaganiteja@gmail.com)
+
+### 🚀 Building today. Innovating tomorrow.
 
 </div>
