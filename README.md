@@ -143,23 +143,40 @@ Tech Stack: Python • TensorFlow • OpenCV • FastAPI
 
 ---
 
-🏗️ How I Think About AI Systems
 
-flowchart LR
-    U["👤 User"] --> API["⚙️ FastAPI"]
-    API --> AI["🧠 AI Engine"]
-    AI --> LLM["🤖 LLM"]
-    AI --> RAG["🔍 Vector Search"]
-    RAG --> DB[("🗄️ Knowledge Base")]
-    LLM --> R["📤 Response"]
-    DB --> RAG
+## 🏗️ How I Think About AI Systems
+
+I design AI applications by connecting backend services, intelligent orchestration, retrieval systems, and language models.
+
+### AI Application Architecture
+
+```mermaid
+flowchart TD
+    U["👤 User"] --> FE["💻 Frontend"]
+    FE --> API["⚙️ FastAPI Backend"]
+    API --> AI["🧠 AI Orchestrator"]
+
+    AI --> EP["🔢 Embedding Model"]
+    EP --> VS["🔍 Vector Search"]
+    VS <--> DB[("🗄️ Knowledge Base")]
+
+    VS --> RC["📚 Retrieved Context"]
+    RC --> PC["📝 Prompt Construction"]
+    AI --> PC
+
+    PC --> LLM["🤖 Large Language Model"]
+    LLM --> RG["📤 Response Generation"]
+    RG --> API
+    API --> FE
+    FE --> U
 
     style U fill:#172554,color:#fff
     style AI fill:#164e63,color:#fff
+    style DB fill:#713f12,color:#fff
     style LLM fill:#14532d,color:#fff
-    style R fill:#713f12,color:#fff
+    style RG fill:#14532d,color:#fff
+```
 
----
 
 📊 GitHub Analytics
 
