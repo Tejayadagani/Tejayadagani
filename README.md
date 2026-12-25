@@ -76,21 +76,22 @@ My interests lie in transforming research concepts into practical AI solutions, 
 
 ---
 
-🧠 My AI Development Workflow
 
+## 🧠 My AI Development Workflow
+
+```mermaid
 flowchart TD
-    A["💡 Real-World Problem"] --> B["📚 Research & Data"]
-    B --> C["🧠 AI / ML Model"]
-    C --> D["⚡ Intelligent Processing"]
+    A["💡 Problem"] --> B["📚 Research & Data"]
+    B --> C["🧠 Model Development"]
+    C --> D["⚡ AI Processing"]
     D --> E["🔗 Backend Integration"]
-    E --> F["🚀 Deploy & Evaluate"]
-    F --> G["📈 Improve & Optimize"]
+    E --> F["🚀 Deployment"]
+    F --> G["📈 Evaluation & Optimization"]
 
     style A fill:#172554,color:#fff
     style C fill:#164e63,color:#fff
     style F fill:#14532d,color:#fff
-
----
+```
 
 🚀 Featured Projects
 
