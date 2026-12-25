@@ -1,14 +1,32 @@
-👋 Hi, I'm Dharmateja!
 
-<div align="center">AI / ML Engineer | Generative AI | Computer Vision
+# 👋 Hi, I'm Dharmateja!
+
+<div align="center">
+
+### AI/ML Engineer | Generative AI | Computer Vision
 
 Building intelligent systems that solve real-world problems.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%26+LLM+Applications;RAG+%26+Multi-Agent+Systems;Deep+Learning+%26+Computer+Vision;Always+Learning.+Always+Building." />""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Tejayadagani)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/teja-yadagani-1a01b72bb)
-""Email" (https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (yadaganiteja@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+Agentic+AI;RAG+%7C+LLM+Applications;Computer+Vision+%7C+NLP" />
 
-</div>---
+<br/>
+
+<a href="https://github.com/Tejayadagani">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/teja-yadagani-1a01b72bb">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:yadaganiteja@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 
 🧑‍💻 About Me
 
