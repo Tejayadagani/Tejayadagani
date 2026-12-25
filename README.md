@@ -143,44 +143,40 @@ Tech Stack: Python • TensorFlow • OpenCV • FastAPI
 
 ---
 
+## 🏗️ AI Systems Architecture
 
-## 🏗️ How I Think About AI Systems
-
-I design AI applications by connecting backend services, intelligent orchestration, retrieval systems, and language models.
-
-### AI Application Architecture
+<div align="center">
 
 ```mermaid
-flowchart TD
-    U["👤 User"] --> FE["💻 Frontend"]
-    FE --> API["⚙️ FastAPI Backend"]
-    API --> AI["🧠 AI Orchestrator"]
+flowchart LR
+    U(("👤 User")) --> API["FastAPI"]
+    API --> AG["AI Orchestrator"]
 
-    AI --> EP["🔢 Embedding Model"]
-    EP --> VS["🔍 Vector Search"]
-    VS <--> DB[("🗄️ Knowledge Base")]
+    AG --> RAG["RAG Pipeline"]
+    AG --> LLM["LLM Engine"]
 
-    VS --> RC["📚 Retrieved Context"]
-    RC --> PC["📝 Prompt Construction"]
-    AI --> PC
+    RAG --> EMB["Embeddings"]
+    EMB --> VDB[("Vector DB")]
+    VDB --> CTX["Context"]
 
-    PC --> LLM["🤖 Large Language Model"]
-    LLM --> RG["📤 Response Generation"]
-    RG --> API
-    API --> FE
-    FE --> U
+    CTX --> LLM
+    LLM --> OUT["Response"]
+    OUT --> U
 
     style U fill:#172554,color:#fff
-    style AI fill:#164e63,color:#fff
-    style DB fill:#713f12,color:#fff
+    style API fill:#164e63,color:#fff
+    style AG fill:#164e63,color:#fff
+    style VDB fill:#713f12,color:#fff
     style LLM fill:#14532d,color:#fff
-    style RG fill:#14532d,color:#fff
+    style OUT fill:#14532d,color:#fff
 ```
 
+**Python • FastAPI • LLMs • RAG • Vector Databases • Agentic AI**
 
-📊 GitHub Analytics
+</div>
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" /><img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" /></div>---
+
+ 
 
 📜 Certifications & Experience
 
